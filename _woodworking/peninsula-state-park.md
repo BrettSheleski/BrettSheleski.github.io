@@ -2,7 +2,7 @@
 title: Peninsula State Park
 summary: A Christmas gift for my mom that I had to pour twice.
 category: other
-order: 1
+order: 2
 featured: true
 cover: /assets/images/woodworking/peninsula-second-pour.jpg
 cover_alt: Wood board with a black lookout tower inside an outline of Peninsula State Park, under wet epoxy
