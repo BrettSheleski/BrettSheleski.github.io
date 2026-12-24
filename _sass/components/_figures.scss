@@ -15,8 +15,22 @@
   margin-block: map-get($spacers, 4);
 }
 
+// The big photo at the top of a project page
+.lead-photo {
+  margin-block: 0 map-get($spacers, 5);
+
+  img {
+    max-height: 80vh;
+    object-fit: cover;
+  }
+}
+
 .gallery {
-  margin-block: map-get($spacers, 4);
+  margin-block: map-get($spacers, 3) map-get($spacers, 4);
+
+  figure {
+    margin-top: var(--#{$prefix}gutter-y);
+  }
 
   img {
     aspect-ratio: 4 / 3;
@@ -29,7 +43,11 @@
 }
 
 .before-after {
-  margin-block: map-get($spacers, 4);
+  margin-block: 0 map-get($spacers, 4);
+
+  figure {
+    margin-top: var(--#{$prefix}gutter-y);
+  }
 }
 
 figcaption {

@@ -1,5 +1,6 @@
 {% assign links = "Software|/software/,Cribbage boards|/cribbage-boards/,Woodworking|/woodworking/,Random stuff|/random/" | split: "," %}
 <a class="skip-link" href="#main">Skip to the good stuff</a>
+{% if page.collection == "woodworking" and page.category == "cribbage-boards" %}{% assign here = "/cribbage-boards/" %}{% else %}{% assign here = page.url %}{% endif %}
 <nav class="navbar navbar-expand-md navbar-dark site-nav" aria-label="Main">
   <div class="container">
     <a class="navbar-brand" href="/">{{ site.title }}</a>
@@ -12,7 +13,7 @@
     <div class="collapse navbar-collapse" id="site-menu">
       <ul class="navbar-nav ms-auto">
         {% for link in links %}{% assign parts = link | split: "|" %}
-        <li class="nav-item"><a class="nav-link{% if page.url contains parts[1] %} active{% endif %}" href="{{ parts[1] }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+        <li class="nav-item"><a class="nav-link{% if here contains parts[1] %} active{% endif %}" href="{{ parts[1] }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
         {% endfor %}
       </ul>
     </div>
