@@ -37,6 +37,11 @@
     object-fit: cover;
   }
 
+  &.is-tall img {
+    aspect-ratio: 2 / 3;
+    object-position: top;
+  }
+
   a:hover img {
     border-color: var(--#{$prefix}link-color);
   }
