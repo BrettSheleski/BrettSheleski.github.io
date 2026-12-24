@@ -25,6 +25,8 @@ The database already knows how those tables are connected. I figured a tool coul
 
 Open a table, pick some rows, and DataTools shows you what's related to them. Follow those to the next table, and the next, as deep as you like. You can edit along the way, and it all saves together or not at all.
 
+{% include photo.html src="/assets/images/datatools-browse.png" zoom=true alt="DataTools with a board selected, the wood it is made of below it, and the supplier of that wood below that" caption="One board, its wood and who sold it, with no SQL. The data in these pictures is made up." %}
+
 It works the same way whether the database is Microsoft SQL Server or SQLite.
 
 ## Build a query once, share it with anybody
@@ -35,7 +37,11 @@ Not everybody who needs data should have to learn SQL to get it. So there's also
 2. Choose what to ask the person running it, like a date range or a name.
 3. Save it and send it to them.
 
+{% include photo.html src="/assets/images/datatools-query-builder.png" zoom=true alt="The query builder, with a tree of related tables on the left and the chosen columns on the right" caption="Building a query. The tables on the left are already connected." %}
+
 They open it, fill in a simple form and get their results. They never have to see the SQL.
+
+{% include photo.html src="/assets/images/datatools-query-viewer.png" zoom=true alt="A form with boxes for wood and board name, and a table of matching cribbage games" caption="What the other person sees. Type walnut, press the button." %}
 
 ## Bringing it back
 

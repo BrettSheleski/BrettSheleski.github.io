@@ -79,7 +79,7 @@ These work in any Markdown file:
 {% include callout.html type="warning" title="Heads up" text="This is **Markdown**." %}
 ```
 
-Callout types are `primary`, `success`, `info`, `warning` and `danger`. Project pages show `photos` at the bottom by themselves, so you only need the gallery line on other pages.
+Add `zoom=true` to a photo to open it full size when clicked. Callout types are `primary`, `success`, `info`, `warning` and `danger`. Project pages show `photos` at the bottom by themselves, so you only need the gallery line on other pages.
 
 ### GitHub Gists
 
