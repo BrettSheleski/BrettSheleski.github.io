@@ -1,6 +1,7 @@
 ---
 title: TimeIsMoney
 summary: A timer that counts money instead of minutes. It started in the bathroom.
+status: In development
 order: 4
 cover: /assets/images/time-is-money.svg
 cover_alt: A timer that shows dollars instead of minutes
