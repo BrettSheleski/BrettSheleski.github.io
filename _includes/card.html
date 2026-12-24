@@ -1,0 +1,13 @@
+{%- comment -%}
+  A card linking to a project.  item: the project   heading: h2 or h3 (h3)
+  Uses the project's title, summary, cover and cover_alt.
+{%- endcomment -%}
+{%- assign tag = include.heading | default: "h3" -%}
+<article class="card h-100">
+<img class="card-img-top{% if include.item.cover_whole %} is-whole{% endif %}" src="{{ include.item.cover | default: '/assets/images/placeholder.svg' | relative_url }}" alt="{{ include.item.cover_alt | escape }}" loading="lazy">
+<div class="card-body d-flex flex-column gap-2">
+{% if include.item.status %}<span class="badge status">{{ include.item.status }}</span>{% endif %}
+<{{ tag }} class="card-title h4 mb-0"><a class="stretched-link" href="{{ include.item.url | relative_url }}">{{ include.item.title }}</a></{{ tag }}>
+<p class="card-text text-body-secondary">{{ include.item.summary }}</p>
+</div>
+</article>

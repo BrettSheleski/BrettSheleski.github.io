@@ -1,0 +1,6 @@
+{%- comment -%} A grid of photos.  photos: a list with src, alt and caption for each {%- endcomment -%}
+<div class="gallery row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+{%- for photo in include.photos -%}
+<figure class="col"><a href="{{ photo.src | relative_url }}"><img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy"></a>{% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}</figure>
+{%- endfor -%}
+</div>

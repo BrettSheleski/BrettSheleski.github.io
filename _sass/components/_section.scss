@@ -1,0 +1,54 @@
+.section {
+  padding-block: map-get($spacers, 5);
+}
+
+// A heading with a "see all" link on the right
+.section-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: map-get($spacers, 4);
+
+  h1,
+  h2 {
+    margin: 0;
+  }
+}
+
+// The full-width colored strip for one featured project
+.band {
+  padding-block: map-get($spacers, 5);
+  color: var(--site-band-text);
+  background: var(--site-band-bg);
+
+  a:not(.btn) {
+    font-weight: $font-weight-bold;
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline-color: currentcolor;
+  }
+}
+
+.more-links a {
+  display: block;
+  padding-block: 1rem;
+  text-decoration: none;
+  border-top: 3px solid currentcolor;
+
+  strong {
+    display: block;
+    font: #{$headings-font-weight} #{$h4-font-size}/1.2 $headings-font-family;
+  }
+
+  span {
+    color: var(--#{$prefix}body-color);
+  }
+
+  &:hover strong {
+    text-decoration: underline;
+  }
+}

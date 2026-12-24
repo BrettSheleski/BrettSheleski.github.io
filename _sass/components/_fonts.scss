@@ -1,0 +1,15 @@
+// Hosted with the site. The files and their licenses are in assets/fonts.
+@mixin font($family, $file, $weight) {
+  @font-face {
+    font-family: $family;
+    font-weight: $weight;
+    font-style: normal;
+    font-display: swap;
+    src: url("/assets/fonts/#{$file}-latin-#{$weight}-normal.woff2") format("woff2");
+  }
+}
+
+@include font("Barlow", "barlow", 400);
+@include font("Barlow", "barlow", 600);
+@include font("Barlow Condensed", "barlow-condensed", 600);
+@include font("JetBrains Mono", "jetbrains-mono", 400);

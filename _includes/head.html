@@ -1,0 +1,18 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+{% feed_meta %}
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+<link rel="manifest" href="/site.webmanifest">
+{% unless page.bootstrap == false %}
+<link rel="preload" href="/assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?{{ site.time | date: '%s' }}">
+<script src="{{ '/assets/js/early.js' | relative_url }}?{{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/site.js' | relative_url }}?{{ site.time | date: '%s' }}" defer></script>
+{% endunless %}
+{% for name in page.styles %}<link rel="stylesheet" href="{{ '/assets/css/pages/' | append: name | append: '.css' | relative_url }}?{{ site.time | date: '%s' }}">
+{% endfor %}{% for name in page.scripts %}<script src="{{ '/assets/js/pages/' | append: name | append: '.js' | relative_url }}?{{ site.time | date: '%s' }}" defer></script>
+{% endfor %}

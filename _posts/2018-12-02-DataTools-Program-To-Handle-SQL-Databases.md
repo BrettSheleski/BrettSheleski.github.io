@@ -11,6 +11,5 @@ tags:
 - SQL
 ---
 
-# DataTools
 
 This is my old Windows Forms application for connecting to databases of various vendors and having a consistent experience among them. Also handy for navigating relational data.

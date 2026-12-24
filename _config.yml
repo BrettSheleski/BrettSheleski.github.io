@@ -1,63 +1,70 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
+# Site settings. Restart the preview after changing this file.
 title: Brett Sheleski
-description: >- # this means to ignore newlines until "baseurl:"
-  Software developer by day (and night)
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "http://brett.sheleski.com" # the base hostname & protocol for your site, e.g. http://example.com
-github_username:  BrettSheleski
+description: I make stuff. Software, cribbage boards, furniture, and the occasional thing nobody asked for.
 author: Brett Sheleski
+url: https://brett.sheleski.com
+lang: en
 
-# Build settings
-sass:
-    sass_dir: styles
+# Links in the footer. Leave one empty to hide it everywhere.
+github_url: https://github.com/BrettSheleski
+linkedin_url: ""
+contact_url: ""
+
 markdown: kramdown
 kramdown:
   input: GFM
 highlighter: rouge
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-exclude:
-  - Gemfile
-  - Gemfile.lock
-  - node_modules
-  - vendor/bundle/
-  - vendor/cache/
-  - vendor/gems/
-  - vendor/ruby/
-  - index.js
-
-host: 0.0.0.0
-
-theme: jekyll-theme-tactile
-exclude: 
-  - .vs/
+# One Markdown (or HTML) file per project. See README.md.
+collections:
+  software:
+    output: true
+    permalink: /software/:name/
+    sort_by: order
+  woodworking:
+    output: true
+    permalink: /woodworking/:name/
+    sort_by: order
+  random:
+    output: true
+    permalink: /random/:name/
+    sort_by: order
 
 defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "default"
-      image: /images/me.jpg
+  - scope: { path: "" }
+    values: { layout: page, image: /images/me.jpg }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: software }
+    values: { layout: software }
+  - scope: { path: "", type: woodworking }
+    values: { layout: project }
+  - scope: { path: "", type: random }
+    values: { layout: project }
+
 plugins:
-  - jekyll-sitemap
-  - jekyll-seo-tag
   - jekyll-feed
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 feed:
   path: atom.xml
+
+sass:
+  sass_dir: _sass
+  load_paths:
+    - node_modules/bootstrap/scss
+  style: compressed
+  # Bootstrap 5.3 still uses older Sass features. These only hide the
+  # warnings about them; real errors still stop the build.
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin, color-functions, if-function]
+
+exclude:
+  - README.md
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - src
+  - scripts

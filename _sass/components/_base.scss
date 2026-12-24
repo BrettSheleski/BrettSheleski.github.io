@@ -1,0 +1,57 @@
+// Turns $site-colors from the theme into CSS variables.
+@mixin site-colors($which) {
+  @each $name, $pair in $site-colors {
+    --site-#{$name}: #{nth($pair, $which)};
+  }
+}
+
+:root,
+[data-bs-theme="light"] {
+  @include site-colors(1);
+}
+
+@include color-mode(dark, true) {
+  @include site-colors(2);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--#{$prefix}link-color);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: $zindex-fixed;
+  padding: $spacer;
+  color: $color-contrast-dark;
+  background: $primary;
+
+  &:not(:focus) {
+    @include visually-hidden();
+  }
+}
+
+// Buttons that only work with scripts stay hidden without them.
+html:not(.js) .needs-js {
+  display: none;
+}
+
+// Links in callouts use the callout's own text color, which is always readable
+.alert a:not(.btn) {
+  font-weight: $font-weight-bold;
+  color: inherit;
+}
+
+.alert > :last-child {
+  margin-bottom: 0;
+}

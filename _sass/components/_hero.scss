@@ -1,0 +1,41 @@
+.hero {
+  overflow: hidden;
+  color: var(--site-hero-text);
+  background: var(--site-hero-bg);
+
+  h1 {
+    @include font-size(4.75rem);
+  }
+
+  .lead {
+    max-width: 40em;
+  }
+}
+
+// The line drawing of a cribbage board (_includes/board-drawing.html)
+.board-drawing {
+  display: block;
+  width: 100%;
+  height: auto;
+  fill: none;
+  stroke: currentcolor;
+
+  // Phones: zoom in on the middle so the holes and text stay readable
+  @include media-breakpoint-down(md) {
+    height: 14rem;
+  }
+
+  .graph {
+    opacity: .16;
+  }
+
+  .peg {
+    fill: $primary;
+  }
+
+  text {
+    font-size: 22px;
+    fill: currentcolor;
+    stroke: none;
+  }
+}

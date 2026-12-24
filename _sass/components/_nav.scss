@@ -1,0 +1,39 @@
+.site-nav {
+  background: var(--site-hero-bg);
+  border-bottom: 1px solid rgba($white, .25);
+
+  .navbar-brand {
+    font-family: $headings-font-family;
+    font-weight: $headings-font-weight;
+    font-size: $h4-font-size;
+  }
+
+  .nav-link {
+    @include media-breakpoint-down(md) {
+      padding-block: .75rem;
+    }
+  }
+
+  :focus-visible {
+    outline-color: $primary;
+  }
+}
+
+// Without scripts the menu button can't open anything, so show the links.
+html:not(.js) .site-nav .collapse {
+  display: block;
+}
+
+.mode-toggle {
+  --#{$prefix}btn-padding-x: .6rem;
+  --#{$prefix}btn-padding-y: .4rem;
+  --#{$prefix}btn-color: #{$white};
+  --#{$prefix}btn-hover-color: #{$primary};
+  --#{$prefix}btn-active-color: #{$primary};
+  line-height: 1;
+
+  svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}

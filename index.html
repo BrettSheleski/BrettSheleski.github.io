@@ -1,50 +1,53 @@
 ---
-layout: home
+layout: base
 ---
-<link rel="stylesheet" href="styles/pages/index.css" >
-<main role="main" >
-<section class="jumbotron text-center mb-0">
-    <div class="container">
-    <div class="text-center">
-        <img src="/images/me.jpg" alt="Picture of Brett Sheleski" class="border-white rounded-circle shadow-lg" />
-    </div>
-    <h1 class="jumbotron-heading">Brett Sheleski</h1>
-    <p class="lead">I make stuff :)</p>
-    <p>
-        <a href="https://www.paypal.me/BrettSheleski/1" class="btn btn-primary my-2">Give me $1</a>
-        <a href="https://www.paypal.me/BrettSheleski/100" class="btn btn-secondary my-2">Give me $100</a>
-    </p>
-    </div>
+{% assign boards = site.woodworking | where: "category", "cribbage-boards" | where: "featured", true %}
+{% assign software = site.software | where: "featured", true %}
+{% assign oddity = site.random | where: "featured", true | first %}
+<header class="hero">
+<div class="container pt-5 pb-3">
+<h1>I make stuff :)</h1>
+<p class="lead">Software, cribbage boards, furniture, and the occasional thing nobody asked for.</p>
+<a class="btn btn-primary" href="/cribbage-boards/">See the boards</a>
+</div>
+{% include board-drawing.html %}
+</header>
+
+<section class="section" aria-labelledby="software">
+<div class="container">
+<div class="section-top"><h2 id="software">Software</h2><a href="/software/">All software</a></div>
+<div class="row g-4 even-pictures">
+{% for item in software limit: 2 %}<div class="{% if forloop.first %}col-lg-7{% else %}col-lg-5{% endif %}">{% include card.html item=item %}</div>{% endfor %}
+</div>
+</div>
 </section>
 
-<div class="album py-2">
-    <div class="container">
-    <p class="lead">
-        Here are some stuff I work on when not working.
-    </p>
-
-    <div class="row">
-    {% for post in site.posts limit:3 %}
-        <div class="col-md-4">
-            <div class="card mb-4 box-shadow">    
-                <div class="card-body">
-                <h3 class="cart-title">
-                    <a href="{{ post.url }}">{{ post.title }}</a>
-                </h3>
-                <p class="card-text">
-                    {{ post.description }}
-                </p>
-                    <div class="btn-group">
-                    <a href="{{ post.url }}" class="btn btn-sm btn-outline-primary">View Post</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    {% endfor %}
-    </div>
-    <a href="posts.html" class="btn btn-primary">
-        View All Posts
-    </a>
+<section class="section pt-0" aria-labelledby="boards">
+<div class="container">
+<div class="section-top"><h2 id="boards">Cribbage boards</h2><a href="/cribbage-boards/">All the boards</a></div>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+{% for item in boards limit: 3 %}<div class="col">{% include card.html item=item %}</div>{% endfor %}
 </div>
-</main>
+</div>
+</section>
 
+{% if oddity %}<section class="band" aria-labelledby="oddity">
+<div class="container">
+<div class="row g-4 g-lg-5 align-items-center">
+<div class="col-md-6"><img class="img-fluid" src="{{ oddity.cover | default: '/assets/images/placeholder.svg' | relative_url }}" alt="{{ oddity.cover_alt | escape }}" loading="lazy"></div>
+<div class="col-md-6"><h2 id="oddity">{{ oddity.title }}</h2><p>{{ oddity.summary }}</p><p class="mb-0"><a href="{{ oddity.url | relative_url }}">The whole story</a></p></div>
+</div>
+</div>
+</section>{% endif %}
+
+<section class="section" aria-labelledby="more">
+<div class="container">
+<h2 id="more" class="mb-4">Everything else</h2>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 more-links">
+<div class="col"><a href="/software/"><strong>More software</strong><span>The rest of the code</span></a></div>
+<div class="col"><a href="/woodworking/"><strong>Other woodworking</strong><span>Things you can't play cribbage on</span></a></div>
+<div class="col"><a href="/random/"><strong>Random stuff</strong><span>Hard to explain</span></a></div>
+<div class="col"><a href="/posts.html"><strong>Posts</strong><span>The occasional write-up</span></a></div>
+</div>
+</div>
+</section>

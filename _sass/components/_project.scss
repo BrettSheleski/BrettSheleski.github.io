@@ -1,0 +1,36 @@
+// Project pages, software pages and posts
+.page-top {
+  padding-block: map-get($spacers, 4) map-get($spacers, 3);
+}
+
+// Comfortable line length for reading
+.prose {
+  max-width: 44rem;
+
+  > h2,
+  > h3 {
+    margin-top: map-get($spacers, 5);
+  }
+
+  // Keep long links and code from pushing phones sideways
+  overflow-wrap: break-word;
+}
+
+// The size, wood and so on list
+.facts {
+  padding: map-get($spacers, 4);
+  margin-bottom: map-get($spacers, 4);
+  background: var(--#{$prefix}secondary-bg);
+
+  dt {
+    font-weight: $font-weight-bold;
+  }
+
+  dd {
+    color: var(--#{$prefix}secondary-color);
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

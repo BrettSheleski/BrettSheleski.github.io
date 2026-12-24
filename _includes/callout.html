@@ -1,0 +1,2 @@
+{%- comment -%} A highlighted note.  text (Markdown), title (optional), type: primary, success, info, warning or danger (info) {%- endcomment -%}
+<div class="alert alert-{{ include.type | default: 'info' }}" role="note">{% if include.title %}<p class="alert-heading h5">{{ include.title }}</p>{% endif %}{{ include.text | markdownify }}</div>

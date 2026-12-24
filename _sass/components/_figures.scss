@@ -1,0 +1,38 @@
+// Photos with captions, galleries and before/after pairs
+.photo,
+.gallery figure,
+.before-after figure {
+  margin: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    border: $border-width solid var(--#{$prefix}border-color);
+  }
+}
+
+.photo {
+  margin-block: map-get($spacers, 4);
+}
+
+.gallery {
+  margin-block: map-get($spacers, 4);
+
+  img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  a:hover img {
+    border-color: var(--#{$prefix}link-color);
+  }
+}
+
+.before-after {
+  margin-block: map-get($spacers, 4);
+}
+
+figcaption {
+  @extend .figure-caption;
+  margin-top: .5rem;
+}

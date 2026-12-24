@@ -1,0 +1,31 @@
+// The parts of Bootstrap this site uses. Need another one, such as
+// "accordion"? Add its line in the same order as Bootstrap's own list:
+// node_modules/bootstrap/scss/bootstrap.scss
+// Parts that need JavaScript also need an import in src/site.ts.
+@import "utilities";
+
+// Drop text colors that are fixed in both modes, such as .text-primary: they
+// can't be readable on both white and ink. Use .text-primary-emphasis.
+$utilities: map-merge($utilities, (
+  "color": map-merge(map-get($utilities, "color"), (
+    "values": map-remove(map-get(map-get($utilities, "color"), "values"), "primary", "secondary", "success", "info", "warning", "danger", "light", "dark")
+  ))
+));
+
+@import "root";
+@import "reboot";
+@import "type";
+@import "images";
+@import "containers";
+@import "grid";
+@import "tables";
+@import "buttons";
+@import "transitions";
+@import "nav";
+@import "navbar";
+@import "card";
+@import "breadcrumb";
+@import "badge";
+@import "alert";
+@import "helpers";
+@import "utilities/api";

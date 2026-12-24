@@ -1,27 +1,14 @@
-<!doctype html>
-<html lang="en" class="bg-light">
-
-<head>
-    {% include meta/standard.html %}
-    {% include meta/favicon.html %}
-    {% include styles/bootstrap.html %}
-    {% include styles/common.html %}
-    {% include google-analytics.html %}
-</head>
-
-<body>
-    <div id="fb-root"></div>
-    <script async defer crossorigin="anonymous"
-        src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v3.2&appId=225377521679770&autoLogAppEvents=1"></script>
-    {% include header.html %}
-    <main role="main" class="container">
-        <div>
-            {{ content }}
-        </div>
-        <div class="fb-comments" data-numposts="25" data-width="100%"></div>
-    </main>
-    {% include footer.html %}
-    {% include scripts/bootstrap.html %}
-</body>
-
-</html>
+---
+layout: base
+---
+<article class="container pb-5">
+<header class="page-top">
+<nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="/posts.html">Posts</a></li><li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li></ol></nav>
+<h1>{{ page.title }}</h1>
+<p class="text-body-secondary"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+</header>
+<div class="prose">
+{{ content }}
+{% include contact.html %}
+</div>
+</article>

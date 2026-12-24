@@ -1,3 +1,24 @@
-_site
-.vs
-.vscode
+# Build output: compiled by `npm start` and by the deploy workflow
+_site/
+assets/js/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Dependencies
+node_modules/
+vendor/bundle/
+.bundle/
+
+# Editors and tools
+.vs/
+.vscode/
+.idea/
+
+# Local files
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini

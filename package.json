@@ -1,20 +1,27 @@
 {
-  "name": "brettsheleski.github.io",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "brett-sheleski-site",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "start" : "bundle exec jekyll serve",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "npm run build:ts && concurrently --kill-others --names types,scripts,jekyll \"tsc --noEmit --watch --preserveWatchOutput\" \"npm run watch:ts\" \"npm run serve\"",
+    "build": "npm run typecheck && npm run build:ts && npm run build:site",
+    "typecheck": "tsc --noEmit",
+    "build:ts": "esbuild src/early.ts src/site.ts \"src/pages/*.ts\" --bundle --format=iife --target=es2022 --minify --outbase=src --outdir=assets/js",
+    "watch:ts": "esbuild src/early.ts src/site.ts \"src/pages/*.ts\" --bundle --format=iife --target=es2022 --sourcemap=inline --outbase=src --outdir=assets/js --watch=forever",
+    "build:site": "bundle exec jekyll build",
+    "serve": "bundle exec jekyll serve --livereload --open-url",
+    "fonts": "node scripts/copy-fonts.ts"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/BrettSheleski/BrettSheleski.github.io.git"
-  },
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/BrettSheleski/BrettSheleski.github.io/issues"
-  },
-  "homepage": "https://github.com/BrettSheleski/BrettSheleski.github.io#readme"
+  "devDependencies": {
+    "@fontsource/barlow": "5.3.1",
+    "@fontsource/barlow-condensed": "5.3.1",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@popperjs/core": "2.11.8",
+    "@types/bootstrap": "5.2.11",
+    "@types/node": "26.6.12",
+    "bootstrap": "5.3.9",
+    "concurrently": "10.1.0",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
 }

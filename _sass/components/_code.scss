@@ -1,0 +1,18 @@
+pre {
+  padding: 1rem 1.15rem;
+  background: var(--site-code-bg);
+  border: $border-width solid var(--#{$prefix}border-color);
+
+  .card & {
+    background: var(--#{$prefix}body-bg);
+  }
+}
+
+// Jekyll's code highlighting (Rouge)
+.highlight {
+  .c, .c1, .cm, .cs, .cd, .ch { color: var(--site-code-comment); }
+  .k, .kc, .kd, .kn, .kp, .kr, .kt, .ow, .o, .cp, .nt { color: var(--site-code-keyword); }
+  .s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sr, .ss, .sx, .dl { color: var(--site-code-string); }
+  .m, .mf, .mh, .mi, .mo, .mb, .mx, .il, .no { color: var(--site-code-number); }
+  .na, .nb, .nc, .nf, .nn, .nv, .vi, .vg, .vc, .nx { color: var(--site-code-name); }
+}

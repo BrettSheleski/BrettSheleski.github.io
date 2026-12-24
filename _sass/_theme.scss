@@ -1,0 +1,155 @@
+// ===========================================================================
+// THEME: the look of the whole site is set here.
+//
+// These are Bootstrap's own variables, set before Bootstrap compiles, plus a
+// few of ours at the end. Change a value, save, and check /style-guide/ to
+// see every color and component in light and dark.
+//
+// Current palette: Ink and coral.
+// ===========================================================================
+
+// --- 1. Palette ------------------------------------------------------------
+// Named once here, used everywhere below.
+$ink:          #171a33;  // header, footer, dark text on coral
+$ink-deep:     #0f1122;  // dark mode page background
+$ink-raised:   #1b1e36;  // dark mode cards
+$ink-line:     #383c5c;  // dark mode borders
+$coral:        #ff7a66;  // buttons, pegs, the big colored band
+$coral-dark:   #b8322a;  // links on light backgrounds (coral is too pale to read)
+$coral-light:  #ff9484;  // links on dark backgrounds
+$mist:         #f4f4f8;  // light mode cards
+$mist-line:    #d3d5e0;  // light mode borders
+$white:        #ffffff;
+
+// --- 2. Bootstrap's named colors ------------------------------------------
+$primary:      $coral;
+$secondary:    #4a5088;
+$success:      #1f7a55;
+$info:         #2f6690;
+$warning:      #f2b84b;
+$danger:       #a8202f;
+$light:        $mist;
+$dark:         $ink;
+
+// Text placed on a colored background is picked from these two, whichever
+// reads better. 4.5 is the WCAG AA minimum.
+$color-contrast-dark:  $ink;
+$color-contrast-light: $white;
+$min-contrast-ratio:   4.5;
+
+// --- 3. Light mode ---------------------------------------------------------
+$body-bg:               $white;
+$body-color:            #14172b;
+$body-emphasis-color:   #14172b;
+$body-secondary-color:  #565a72;  // quieter text
+$body-secondary-bg:     $mist;
+$body-tertiary-color:   #565a72;
+$body-tertiary-bg:      $mist;
+$border-color:          $mist-line;
+$link-color:            $coral-dark;
+$link-hover-color:      #8f231c;
+$primary-text-emphasis: $coral-dark;
+$code-color:            #8f231c;
+
+// --- 4. Dark mode ----------------------------------------------------------
+$body-bg-dark:               $ink-deep;
+$body-color-dark:            #f3f3fa;
+$body-emphasis-color-dark:   $white;
+$body-secondary-color-dark:  #b0b3cb;
+$body-secondary-bg-dark:     $ink-raised;
+$body-tertiary-color-dark:   #b0b3cb;
+$body-tertiary-bg-dark:      $ink-raised;
+$border-color-dark:          $ink-line;
+$link-color-dark:            $coral-light;
+$link-hover-color-dark:      #ffb8ad;
+$primary-text-emphasis-dark: $coral-light;
+$code-color-dark:            #ffb8ad;
+
+// --- 5. Fonts --------------------------------------------------------------
+// The files are in assets/fonts. To change them, edit scripts/copy-fonts.ts,
+// run `npm run fonts`, and update _sass/components/_fonts.scss to match.
+$font-family-sans-serif: "Barlow", system-ui, "Segoe UI", Arial, sans-serif;
+$font-family-monospace:  "JetBrains Mono", Consolas, Menlo, monospace;
+$headings-font-family:   "Barlow Condensed", "Arial Narrow", sans-serif;
+$headings-font-weight:   600;
+$headings-line-height:   1.08;
+$font-weight-bold:       600;  // the bold Barlow file we host
+$font-weight-semibold:   600;
+
+$font-size-base:         1.0625rem;  // 17px
+$line-height-base:       1.55;
+$h1-font-size:           3.5rem;
+$h2-font-size:           2.75rem;
+$h3-font-size:           1.8rem;
+$h4-font-size:           1.5rem;
+$h5-font-size:           1.25rem;
+$h6-font-size:           1.0625rem;
+$code-font-size:         .9em;
+
+// --- 6. Shape and spacing --------------------------------------------------
+// Screen sizes where layouts change. Bootstrap's extra-extra-large size is
+// left out to keep the stylesheet smaller.
+$grid-breakpoints:     (xs: 0, sm: 576px, md: 768px, lg: 992px, xl: 1200px);
+$container-max-widths: (sm: 540px, md: 720px, lg: 960px, xl: 1140px);
+
+$spacer:           1rem;
+$border-width:     1.5px;
+$border-radius:    0;       // square corners, like a drawing. Try .5rem.
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$enable-shadows:   false;   // flat. true adds Bootstrap's shadows to buttons.
+$box-shadow:       0 .5rem 1rem rgba($ink-deep, .18);
+$grid-gutter-width: 1.5rem;
+
+// --- 7. Components ---------------------------------------------------------
+$link-decoration:        underline;
+$link-underline-offset:  .15em;
+$btn-font-weight:        600;
+$btn-padding-y:          .65rem;
+$btn-padding-x:          1.35rem;
+
+$card-bg:                var(--bs-secondary-bg);
+$card-border-color:      var(--bs-link-color);
+$card-spacer-y:          1.4rem;
+$card-spacer-x:          1.5rem;
+$card-cap-bg:            transparent;
+
+$navbar-padding-y:           .6rem;
+$navbar-nav-link-padding-x:  .85rem;
+$navbar-dark-color:          $white;
+$navbar-dark-hover-color:    $coral;
+$navbar-dark-active-color:   $coral;
+$navbar-dark-brand-color:    $white;
+$navbar-dark-toggler-border-color: rgba($white, .5);
+$nav-link-font-weight:       600;
+
+$badge-font-size:        .85em;
+$badge-font-weight:      600;
+$badge-padding-y:        .4em;
+$badge-padding-x:        .7em;
+
+$breadcrumb-divider-color:     var(--bs-secondary-color);
+$breadcrumb-active-color:      var(--bs-secondary-color);
+$figure-caption-color:         var(--bs-secondary-color);
+$figure-caption-font-size:     .95rem;
+
+// --- 8. Our own colors -----------------------------------------------------
+// Each becomes a CSS variable that changes with the mode. For example
+// "hero-bg" is var(--site-hero-bg).
+$site-colors: (
+  //            light         dark
+  "hero-bg":   ($ink,         #1f2347),
+  "hero-text": ($white,       $white),
+  "band-bg":   ($coral,       $coral),
+  "band-text": ($ink,         $ink),
+  "foot-bg":   ($ink,         #090a15),
+  "foot-text": (#e4e5f0,      #d6d8e8),
+
+  // Code blocks and gists
+  "code-bg":      ($mist,     $ink-raised),
+  "code-comment": (#5d6178,   #a3a7c4),
+  "code-keyword": (#a32a22,   #ff9484),
+  "code-string":  (#1b6b4a,   #8fd6b4),
+  "code-number":  (#7a4a00,   #f2c879),
+  "code-name":    (#3b4196,   #aab4ff),
+);

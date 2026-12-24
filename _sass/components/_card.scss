@@ -1,0 +1,47 @@
+.card {
+  .card-img-top {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-bottom: $border-width solid var(--#{$prefix}border-color);
+  }
+
+  // A picture that should be seen whole, such as a diagram
+  .card-img-top.is-whole {
+    object-fit: contain;
+    background: $mist;
+  }
+
+  .card-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  &:hover .card-title .stretched-link,
+  .card-title .stretched-link:focus-visible {
+    text-decoration: underline;
+  }
+
+  // Bootstrap stretches the link over the card, so outline the whole card
+  .stretched-link:focus-visible {
+    outline: 0;
+
+    &::after {
+      outline: 3px solid var(--#{$prefix}link-color);
+      outline-offset: 3px;
+    }
+  }
+}
+
+.status {
+  align-self: flex-start;
+  color: var(--#{$prefix}body-color);
+  border: $border-width solid currentcolor;
+}
+
+// Cards of different widths side by side: match the picture heights instead
+.even-pictures .card-img-top {
+  @include media-breakpoint-up(lg) {
+    height: 20rem;
+    aspect-ratio: auto;
+  }
+}

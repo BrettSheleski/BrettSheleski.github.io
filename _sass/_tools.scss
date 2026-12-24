@@ -1,0 +1,43 @@
+// Everything a stylesheet needs to use the theme: its variables and
+// Bootstrap's variables, maps and mixins. This outputs no CSS by itself, so a
+// custom page's .scss file can start with @import "tools";
+@import "functions";
+@import "theme";
+@import "variables";
+@import "variables-dark";
+@import "maps";
+@import "mixins";
+
+// Bootstrap switches to dark only when a script sets data-bs-theme. This
+// version also follows the visitor's device when nothing is set, so dark mode
+// works with scripts turned off.
+@mixin color-mode($mode: light, $root: false) {
+  [data-bs-theme="#{$mode}"] {
+    @content;
+  }
+  @if $mode == dark {
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-bs-theme]) {
+        @content;
+      }
+    }
+  }
+}
+
+// Coral is too pale for outlined buttons on white, so they use the readable
+// link and text colors, which change with the mode.
+@mixin button-outline-variant($color, $rest...) {
+  $text: if($color == $primary, var(--#{$prefix}link-color), var(--#{$prefix}body-color));
+  --#{$prefix}btn-color: #{$text};
+  --#{$prefix}btn-border-color: #{$text};
+  --#{$prefix}btn-hover-color: var(--#{$prefix}body-bg);
+  --#{$prefix}btn-hover-bg: #{$text};
+  --#{$prefix}btn-hover-border-color: #{$text};
+  --#{$prefix}btn-focus-shadow-rgb: #{to-rgb($color)};
+  --#{$prefix}btn-active-color: var(--#{$prefix}body-bg);
+  --#{$prefix}btn-active-bg: #{$text};
+  --#{$prefix}btn-active-border-color: #{$text};
+  --#{$prefix}btn-disabled-color: #{$text};
+  --#{$prefix}btn-disabled-bg: transparent;
+  --#{$prefix}btn-disabled-border-color: #{$text};
+}

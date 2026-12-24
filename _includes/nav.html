@@ -1,0 +1,20 @@
+{% assign links = "Software|/software/,Cribbage boards|/cribbage-boards/,Woodworking|/woodworking/,Random stuff|/random/" | split: "," %}
+<a class="skip-link" href="#main">Skip to the good stuff</a>
+<nav class="navbar navbar-expand-md navbar-dark site-nav" aria-label="Main">
+  <div class="container">
+    <a class="navbar-brand" href="/">{{ site.title }}</a>
+    <div class="d-flex gap-2 order-md-last">
+      <button type="button" class="btn mode-toggle needs-js" aria-label="Switch between light and dark" title="Switch between light and dark">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path></svg>
+      </button>
+      <button type="button" class="navbar-toggler needs-js" data-bs-toggle="collapse" data-bs-target="#site-menu" aria-controls="site-menu" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    </div>
+    <div class="collapse navbar-collapse" id="site-menu">
+      <ul class="navbar-nav ms-auto">
+        {% for link in links %}{% assign parts = link | split: "|" %}
+        <li class="nav-item"><a class="nav-link{% if page.url contains parts[1] %} active{% endif %}" href="{{ parts[1] }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</nav>

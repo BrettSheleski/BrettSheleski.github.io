@@ -1,0 +1,47 @@
+<div class="container py-5">
+<h2>{{ include.mode | capitalize }} mode</h2>
+
+<h3 class="mt-5">Colors</h3>
+{% assign swatches = "body-bg,body-color,secondary-bg,secondary-color,border-color,link-color,primary,secondary,success,info,warning,danger" | split: "," %}
+<ul class="swatches">{% for s in swatches %}<li class="swatch swatch-{{ s }}"><span></span>{{ s }}</li>{% endfor %}{% assign ours = "hero-bg,hero-text,band-bg,band-text,foot-bg,foot-text,code-bg,code-comment,code-keyword,code-string,code-number,code-name" | split: "," %}{% for s in ours %}<li class="swatch swatch-{{ s }}"><span></span>{{ s }}</li>{% endfor %}</ul>
+
+<h3 class="mt-5">Text</h3>
+<p class="h1">Heading 1</p><p class="h2">Heading 2</p><p class="h3">Heading 3</p><p class="h4">Heading 4</p><p class="h5">Heading 5</p>
+<p class="lead">Lead text, for the first line of a page.</p>
+<p>Normal text with <a href="#main">a link</a>, <strong>bold</strong>, <em>italic</em>, <code>code</code> and <kbd>Ctrl</kbd>. <span class="text-body-secondary">Quieter text.</span> <span class="text-primary-emphasis">Accent text.</span></p>
+<blockquote class="blockquote">A quote, for when somebody says something good.</blockquote>
+<ul><li>A list</li><li>With two things in it</li></ul>
+<div class="table-responsive"><table class="table"><thead><tr><th scope="col">Peg</th><th scope="col">Holes</th></tr></thead><tbody><tr><td>Front</td><td>121</td></tr><tr><td>Back</td><td>90</td></tr></tbody></table></div>
+
+<h3 class="mt-5">Buttons and badges</h3>
+<p class="d-flex flex-wrap gap-2"><a class="btn btn-primary" href="#main">Primary</a><a class="btn btn-secondary" href="#main">Secondary</a><a class="btn btn-outline-primary" href="#main">Outline primary</a><a class="btn btn-outline-secondary" href="#main">Outline secondary</a><button type="button" class="btn btn-primary" disabled>Disabled</button></p>
+<p class="d-flex flex-wrap gap-2"><span class="badge status">In development</span><span class="badge text-bg-primary">Primary</span><span class="badge text-bg-secondary">Secondary</span><span class="badge text-bg-success">Success</span><span class="badge text-bg-info">Info</span><span class="badge text-bg-warning">Warning</span><span class="badge text-bg-danger">Danger</span></p>
+
+<h3 class="mt-5">Callouts</h3>
+{% assign kinds = "primary,success,info,warning,danger" | split: "," %}{% for kind in kinds %}{% capture words %}Some **bold** words and [a link](#main).{% endcapture %}{% assign heading = kind | capitalize %}{% include callout.html type=kind title=heading text=words %}{% endfor %}
+
+<h3 class="mt-5">Cards</h3>
+<div class="row row-cols-1 row-cols-md-3 g-4">{% for item in site.software limit: 1 %}<div class="col">{% include card.html item=item heading="h4" %}</div>{% endfor %}{% for item in site.woodworking limit: 2 %}<div class="col">{% include card.html item=item heading="h4" %}</div>{% endfor %}</div>
+
+<h3 class="mt-5">Page parts</h3>
+<nav aria-label="Sample breadcrumb, {{ include.mode }}"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="#main">Woodworking</a></li><li class="breadcrumb-item active">This page</li></ol></nav>
+<dl class="facts"><dt>Wood</dt><dd>Some kind of tree</dd><dt>Size</dt><dd>As long as the wood was</dd></dl>
+{% assign sample = site.woodworking | where: "category", "cribbage-boards" | first %}{% include gallery.html photos=sample.photos %}
+{% include before-after.html before="/assets/images/placeholder.svg" after="/assets/images/placeholder.svg" before_alt="Placeholder picture" after_alt="Placeholder picture" %}
+
+<h3 class="mt-5">Code</h3>
+{% highlight typescript %}
+// Count the holes on a board
+const tracks = 3;
+function holes(perTrack: number, label = "board"): string {
+  return `${label}: ${perTrack * tracks}`;
+}
+{% endhighlight %}
+{% highlight bash %}
+echo "Hello World" | ./tts.sh > helloworld.mp3  # say it out loud
+{% endhighlight %}
+{% if include.mode == "light" %}{% include github-gist.html id="BrettSheleski/a54bba8bca02bab0d7c023ff96575c12" file="tts.sh" %}{% else %}{% include github-gist.html id="BrettSheleski/a54bba8bca02bab0d7c023ff96575c12" %}{% endif %}
+</div>
+<div class="hero"><div class="container pt-5 pb-3"><p class="h1">Header area</p><p class="lead">With the drawing, a button and a line of text.</p><a class="btn btn-primary" href="#main">Button</a></div>{% include board-drawing.html %}</div>
+<div class="band"><div class="container"><p class="h2">Colored band</p><p class="mb-0">For one featured project. <a href="#main">A link</a></p></div></div>
+<div class="site-footer"><div class="container">Footer <a href="#main">with a link</a></div></div>

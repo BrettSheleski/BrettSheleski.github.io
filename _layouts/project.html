@@ -1,0 +1,18 @@
+---
+layout: base
+---
+{% if page.collection == "random" %}{% assign up_name = "Random stuff" %}{% assign up_url = "/random/" %}{% elsif page.category == "cribbage-boards" %}{% assign up_name = "Cribbage boards" %}{% assign up_url = "/cribbage-boards/" %}{% else %}{% assign up_name = "Woodworking" %}{% assign up_url = "/woodworking/" %}{% endif %}
+<article class="container pb-5">
+<header class="page-top">
+<nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="{{ up_url }}">{{ up_name }}</a></li><li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li></ol></nav>
+<h1>{{ page.title }}</h1>
+{% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+</header>
+<div class="row g-4 g-lg-5">
+<div class="col-lg-8"><div class="prose">
+{{ content }}
+</div></div>
+{% if page.facts %}<aside class="col-lg-4 order-first order-lg-last" aria-label="Details"><dl class="facts">{% for fact in page.facts %}<dt>{{ fact[0] }}</dt><dd>{{ fact[1] }}</dd>{% endfor %}</dl></aside>{% endif %}
+</div>
+{% if page.photos %}{% include gallery.html photos=page.photos %}{% endif %}
+</article>

@@ -14,7 +14,6 @@ tags:
 ---
 
 
-# Text to Speech Bash Script
 
 For my home Asterisk Phone Server I wanted to create an extension which could dialed and get a random Chuck Norris fact recited to the caller.
 

@@ -1,0 +1,70 @@
+// GitHub Gists (_includes/github-gist.html). GitHub's own stylesheet loads
+// with each gist and is light only, so these rules put our colors back.
+.gist-embed {
+  margin-block: map-get($spacers, 4);
+  border: $border-width solid var(--#{$prefix}border-color);
+
+  .gist-link {
+    padding: .75rem 1rem;
+    margin: 0;
+    overflow-wrap: anywhere;
+    background: var(--#{$prefix}secondary-bg);
+  }
+
+  .gist {
+    .gist-file {
+      margin: 0;
+      font-family: inherit;
+      border: 0;
+      border-radius: 0;
+    }
+
+    .gist-data {
+      background: var(--site-code-bg);
+      border: 0;
+      border-top: $border-width solid var(--#{$prefix}border-color);
+      border-radius: 0;
+    }
+
+    .blob-wrapper {
+      background: transparent;
+      border-radius: 0;
+    }
+
+    .blob-num,
+    .blob-code,
+    .blob-code-inner {
+      font-family: $font-family-monospace;
+      font-size: .875rem;
+      line-height: 1.6;
+      color: var(--#{$prefix}body-color);
+      background: transparent;
+    }
+
+    .blob-num {
+      color: var(--site-code-comment);
+    }
+
+    .highlight {
+      color: var(--#{$prefix}body-color);
+      background: transparent;
+    }
+
+    .markdown-body {
+      color: var(--#{$prefix}body-color);
+      background: transparent;
+    }
+
+    .pl-c { color: var(--site-code-comment); }
+    .pl-k, .pl-ent { color: var(--site-code-keyword); }
+    .pl-s, .pl-pds, .pl-sr, .pl-s .pl-pse .pl-s1 { color: var(--site-code-string); }
+    .pl-c1, .pl-mh { color: var(--site-code-number); }
+    .pl-e, .pl-en, .pl-v, .pl-smw, .pl-s .pl-v { color: var(--site-code-name); }
+    .pl-smi, .pl-s .pl-s1, .pl-mi, .pl-mb { color: var(--#{$prefix}body-color); }
+
+    // GitHub's strip under the code; our link above already covers it
+    .gist-meta {
+      display: none;
+    }
+  }
+}

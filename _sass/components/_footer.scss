@@ -1,0 +1,15 @@
+.site-footer {
+  padding-block: map-get($spacers, 4);
+  color: var(--site-foot-text);
+  background: var(--site-foot-bg);
+
+  a {
+    display: inline-block;
+    padding-block: .6rem;
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline-color: $primary;
+  }
+}

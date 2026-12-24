@@ -1,0 +1,34 @@
+---
+---
+@import "tools";
+
+.mode-sample {
+  color: var(--#{$prefix}body-color);
+  background: var(--#{$prefix}body-bg);
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: $spacer;
+  padding: 0;
+  list-style: none;
+}
+
+.swatch span {
+  display: block;
+  height: 4rem;
+  border: $border-width solid var(--#{$prefix}border-color);
+}
+
+@each $name in (body-bg, body-color, secondary-bg, secondary-color, border-color, link-color, primary, secondary, success, info, warning, danger) {
+  .swatch-#{$name} span {
+    background: var(--#{$prefix}#{$name});
+  }
+}
+
+@each $name, $pair in $site-colors {
+  .swatch-#{$name} span {
+    background: var(--site-#{$name});
+  }
+}

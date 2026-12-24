@@ -1,0 +1,5 @@
+{%- comment -%} Two photos side by side.  before, after, before_alt, after_alt, before_caption ("Before"), after_caption ("After") {%- endcomment -%}
+<div class="before-after row row-cols-1 row-cols-sm-2 g-4">
+<figure class="col"><img src="{{ include.before | relative_url }}" alt="{{ include.before_alt | escape }}" loading="lazy"><figcaption>{{ include.before_caption | default: "Before" }}</figcaption></figure>
+<figure class="col"><img src="{{ include.after | relative_url }}" alt="{{ include.after_alt | escape }}" loading="lazy"><figcaption>{{ include.after_caption | default: "After" }}</figcaption></figure>
+</div>

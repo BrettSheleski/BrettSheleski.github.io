@@ -1,0 +1,16 @@
+---
+layout: base
+---
+<article class="container pb-5">
+<header class="page-top">
+<nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="/software/">Software</a></li><li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li></ol></nav>
+<h1>{{ page.title }}</h1>
+{% if page.status %}<p><span class="badge status">{{ page.status }}</span></p>{% endif %}
+{% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+{% if page.links %}<p class="d-flex flex-wrap gap-2">{% for link in page.links %}<a class="btn {% if forloop.first %}btn-primary{% else %}btn-outline-secondary{% endif %}" href="{{ link.url }}">{{ link.text }}</a>{% endfor %}</p>{% endif %}
+</header>
+<div class="prose">
+{{ content }}
+</div>
+{% if page.photos %}{% include gallery.html photos=page.photos %}{% endif %}
+</article>

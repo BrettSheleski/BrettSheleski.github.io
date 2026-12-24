@@ -1,0 +1,14 @@
+---
+title: Style guide
+permalink: /style-guide/
+layout: base
+noindex: true
+sitemap: false
+styles: [style-guide]
+---
+<div class="container page-top"><h1>Style guide</h1><p class="lead">Every color and component, in both modes. Edit <code>_sass/_theme.scss</code> and see what happens here.</p></div>
+{% for mode in (0..1) %}{% if mode == 0 %}{% assign name = "light" %}{% else %}{% assign name = "dark" %}{% endif %}
+<section class="mode-sample" data-bs-theme="{{ name }}" aria-label="{{ name | capitalize }} mode">
+{% include style-guide/sample.html mode=name %}
+</section>
+{% endfor %}
