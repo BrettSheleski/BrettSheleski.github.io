@@ -17,7 +17,9 @@ redirect_from:
 ---
 {% include callout.html type="danger" title="Name an output file" text="If you don't, both of these **overwrite the original recording**. Comcut's cuts are permanent, and commercial detection does make mistakes." %}
 
-Two Bash scripts for recorded TV. [Comskip](https://github.com/erikkaashoek/Comskip) finds the commercials and [FFmpeg](https://ffmpeg.org/) does the work on the video, without re-encoding it.
+I wrote these for Plex to run after its DVR finished a recording. Plex has since built something very similar right in, so I don't really use them anymore. I kept them general-purpose on purpose, though, so they work on recordings from anywhere.
+
+They're two Bash scripts. [Comskip](https://github.com/erikkaashoek/Comskip) finds the commercials and [FFmpeg](https://ffmpeg.org/) does the work on the video, without re-encoding it.
 
 - **Comchap** adds chapters, so you can skip a whole commercial break with one button. Nothing is removed.
 - **Comcut** removes the breaks, and adds chapters where they used to be.
@@ -53,7 +55,7 @@ The [README](https://github.com/BrettSheleski/comchap#readme) has the rest. Ther
 
 ## Use it with Plex
 
-Plex can run a script on each recording when it finishes.
+Try [Plex's own commercial detection](https://support.plex.tv/articles/115003944134-removing-commercials/) first. If you'd rather use Comchap, Plex can run a script on each recording when it finishes.
 
 1. Make a script like the one below, with the full path to wherever you put Comchap.
 2. Save it as `comchap.sh` in a folder named `Scripts` inside your [Plex data folder](https://support.plex.tv/articles/202915258-where-is-the-plex-media-server-data-directory-located/), and make it executable.

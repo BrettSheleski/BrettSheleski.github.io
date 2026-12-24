@@ -1,7 +1,7 @@
 ---
 title: SCORM API Wrapper (my fork)
 summary: The pipwerks SCORM wrapper, minus the crash when a course runs in an iframe on another domain.
-order: 5
+order: 6
 cover: /assets/images/scorm-origin.svg
 cover_alt: Diagram of a course inside a page from another domain, carrying on without an LMS
 cover_whole: true

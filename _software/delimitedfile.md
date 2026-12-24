@@ -1,7 +1,7 @@
 ---
 title: DelimitedFile.net
 summary: A .NET library for reading and writing CSV and other delimited files.
-order: 4
+order: 5
 cover: /assets/images/delimited-file.svg
 cover_alt: Rows of comma-separated text turning into a table
 cover_whole: true
@@ -18,7 +18,13 @@ CSV files look simple right up until somebody puts a comma in one. This handles 
 
 ## The rewrite
 
-I've been rewriting it on the [`rewrite` branch](https://github.com/BrettSheleski/DelimitedFile.net/tree/rewrite). It reads rows as you go, so big files don't eat your memory, and it's async all the way through.
+I'm rewriting it on the [`rewrite` branch](https://github.com/BrettSheleski/DelimitedFile.net/tree/rewrite), and I think it's close to done.
+
+The big change: there's no longer an object that stands for the file. The format only matters while you're reading or writing, so now a `DelimitedFileReader` and a `DelimitedFileWriter` do all the work.
+
+Rows come through `IEnumerable` or `IAsyncEnumerable`, so only one has to be in memory at a time, no matter how big the file is.
+
+The nice parts are still there, like turning rows into your own objects automatically, using attributes or a custom mapping:
 
 ```csharp
 class Board
