@@ -2,7 +2,7 @@
 title: Sample table
 summary: Placeholder. A real piece of furniture goes here.
 category: other
-order: 1
+order: 2
 cover_alt: Placeholder picture
 ---
 Placeholder. A few words about it go here.
