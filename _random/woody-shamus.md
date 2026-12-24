@@ -50,4 +50,4 @@ There's no real logic to where or when he shows up. It just happens. Beer may be
 
 ## The trophy
 
-I wasn't done with that photo. It's also where the little gold man on top of our cribbage league trophy came from.
+I wasn't done with that photo. It's also where the little gold man on top of [our cribbage league trophy](/random/cribbage-league-trophies/) came from.
