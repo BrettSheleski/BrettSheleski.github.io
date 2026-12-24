@@ -11,6 +11,8 @@ layout: base
 </header>
 <div class="prose">
 {{ content }}
+{% if page.tip %}<p class="mt-5">Free, like most of my ideas. If it saved you some time, you can <a href="{{ site.tip_url }}">give me $1</a>. I'll probably spend it on wood.</p>{% endif %}
+{% if page.ask %}{% include contact.html text=page.ask %}{% endif %}
 </div>
 {% if page.photos %}{% include gallery.html photos=page.photos %}{% endif %}
 </article>

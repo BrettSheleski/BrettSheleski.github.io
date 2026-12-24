@@ -34,3 +34,10 @@
     }
   }
 }
+
+// Tables written in Markdown get Bootstrap's table style. Wide ones scroll.
+.prose > table {
+  @extend .table;
+  display: block;
+  overflow-x: auto;
+}

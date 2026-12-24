@@ -59,7 +59,7 @@ The story goes here.
 - `category` is only for woodworking: `cribbage-boards` or `other`.
 - `order` sorts the lists. `featured` puts it on the homepage.
 - `facts` and `photos` are optional, and `facts` can have any names you like.
-- Software can also have a `status` and a list of `links`, each with `text` and `url`.
+- Software can also have a `status` and a list of `links`, each with `text` and `url`. `tip: true` adds the tip link, and `ask` adds a contact line.
 
 For a post, make `_posts/YYYY-MM-DD-some-title.md` with a `title` and `description`.
 

@@ -13,15 +13,13 @@ tags:
 - ffmpeg
 ---
 
-
+{% include callout.html type="warning" title="A note from 2026" text="The service this used was never an official one, and it has probably stopped working. I'm leaving this up for the Chuck Norris hotline." %}
 
 For my home Asterisk Phone Server I wanted to create an extension which could dialed and get a random Chuck Norris fact recited to the caller.
 
 At first I tried using tools like [espeak](http://espeak.sourceforge.net/) (and others) but found that the output audio was not very desirable and difficult to understand.  I then found several online text to speech services which provided pretty decent output.  One of which was [https://www.naturalreaders.com/online/](https://www.naturalreaders.com/online/).  After examining the network traffic in Chrome Developer Tools I found that the online form is simply doing an HTTP Post to a specific address resulting in a file download containing an mp3 file of the spoken text.
 
 I wrote a bash script to automate this, <em>naturally</em>.
-
-{% include github-gist.html id="BrettSheleski/a54bba8bca02bab0d7c023ff96575c12" %}
 
 The script dumps the downloaded mp3 data to the standard output.  This is done so it can be easily piped to other programs to convert or do whatever with it.  Here is an example usage:
 
