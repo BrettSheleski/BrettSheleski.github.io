@@ -28,7 +28,7 @@ That opens the site in your browser and rebuilds the TypeScript, Sass and pages 
 | `_software/`, `_woodworking/`, `_random/` | One file per project |
 | `_posts/` | Posts |
 | `_includes/`, `_layouts/` | Reusable pieces and page shells |
-| `_plugins/` | Makes links to other sites open in a new tab, by itself |
+| `_plugins/` | Opens links to other sites in a new tab, and gives shared links the project's own picture |
 | `_sass/components/` | Styles for each piece |
 | `_sass/_bootstrap-parts.scss` | Which parts of Bootstrap are included |
 | `assets/css/pages/`, `src/pages/` | Styles and scripts for single pages |
