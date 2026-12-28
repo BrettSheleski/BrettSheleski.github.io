@@ -1,10 +1,10 @@
 {% assign links = "Software|/software/,Woodworking|/woodworking/,Cribbage boards|/cribbage-boards/,Random stuff|/random/" | split: "," %}
 <a class="skip-link" href="#main">Skip to the good stuff</a>
 {% if page.collection == "woodworking" and page.category == "cribbage-boards" %}{% assign here = "/cribbage-boards/" %}{% else %}{% assign here = page.url %}{% endif %}
-<nav class="navbar navbar-expand-md navbar-dark site-nav" aria-label="Main">
+<nav class="navbar navbar-expand-lg navbar-dark site-nav" aria-label="Main">
   <div class="container">
-    <a class="navbar-brand" href="/">{% unless page.url == "/" %}<img class="face" src="/images/me.jpg" alt="" width="385" height="426">{% endunless %}{{ site.title }}</a>
-    <div class="d-flex gap-2 order-md-last">
+    <a class="navbar-brand" href="/">{% unless page.url == "/" %}<img class="face" src="/images/me.jpg" alt="" width="480" height="480">{% endunless %}{{ site.title }}</a>
+    <div class="d-flex gap-2 order-lg-last">
       <button type="button" class="btn mode-toggle needs-js" aria-label="Switch between light and dark" title="Switch between light and dark">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path></svg>
       </button>

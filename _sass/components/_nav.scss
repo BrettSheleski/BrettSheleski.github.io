@@ -5,20 +5,31 @@
   .navbar-brand {
     font-family: $headings-font-family;
     font-weight: $headings-font-weight;
-    font-size: $h4-font-size;
+    font-size: clamp(1.4rem, 7.2vw, 1.85rem); // smaller on small phones, so it fits
+    margin-right: 0;
+    line-height: 1.2;
     display: flex;
     align-items: center;
     gap: .6rem;
+
+    @include media-breakpoint-up(lg) {
+      font-size: 2.15rem;
+    }
   }
 
   // Your photo next to your name (every page but the homepage, which has a big one)
   .face {
-    width: 2.25rem;
-    height: 2.25rem;
+    width: 2.5rem;
+    height: 2.5rem;
+
+    @include media-breakpoint-up(lg) {
+      width: 3rem;
+      height: 3rem;
+    }
   }
 
   .nav-link {
-    @include media-breakpoint-down(md) {
+    @include media-breakpoint-down(lg) {
       padding-block: .75rem;
     }
   }
