@@ -3,10 +3,10 @@
   padding-block: map-get($spacers, 4) map-get($spacers, 3);
 }
 
-// Comfortable line length for reading
+// Text written in Markdown. "content" is as wide as the page, and "prose" is a
+// narrower column for reading.
+.content,
 .prose {
-  max-width: 44rem;
-
   > h2,
   > h3 {
     margin-top: map-get($spacers, 5);
@@ -14,6 +14,16 @@
 
   // Keep long links and code from pushing phones sideways
   overflow-wrap: break-word;
+}
+
+.prose {
+  max-width: 44rem;
+}
+
+// Don't stretch screenshots past their real size
+.content .photo img {
+  width: auto;
+  max-width: 100%;
 }
 
 // The size, wood and so on list
@@ -36,6 +46,7 @@
 }
 
 // Tables written in Markdown get Bootstrap's table style. Wide ones scroll.
+.content > table,
 .prose > table {
   @extend .table;
   display: block;

@@ -9,7 +9,7 @@ layout: base
 {% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
 {% if page.links %}<p class="d-flex flex-wrap gap-2">{% for link in page.links %}<a class="btn {% if forloop.first %}btn-primary{% else %}btn-outline-secondary{% endif %}" href="{{ link.url }}">{{ link.text }}</a>{% endfor %}</p>{% endif %}
 </header>
-<div class="prose">
+<div class="content">
 {{ content }}
 {% if page.tip %}<p class="mt-5">Free, like most of my ideas. If it saved you some time, you can <a href="{{ site.tip_url }}">give me $1</a>. I'll probably spend it on wood.</p>{% endif %}
 {% if page.ask %}{% include contact.html text=page.ask %}{% endif %}

@@ -1,3 +1,12 @@
+@mixin photo-edge {
+  border: $border-width solid $photo-border;
+  box-shadow: $photo-shadow;
+}
+
+.photo-edge {
+  @include photo-edge;
+}
+
 // Photos with captions, galleries and before/after pairs
 .photo,
 .gallery figure,
@@ -7,7 +16,7 @@
   img {
     display: block;
     width: 100%;
-    border: $border-width solid var(--#{$prefix}border-color);
+    @include photo-edge;
   }
 }
 

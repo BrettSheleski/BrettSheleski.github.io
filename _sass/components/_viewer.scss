@@ -1,0 +1,53 @@
+// The bigger photo you get by clicking one (src/photo-viewer.ts)
+.viewer {
+  width: fit-content;
+  max-width: 100vw;
+  max-height: 100vh;
+  padding: map-get($spacers, 3);
+  margin: auto;
+  overflow: hidden;
+  color: $white;
+  text-align: center;
+  cursor: zoom-out;
+  background: none;
+  border: 0;
+
+  &::backdrop {
+    background: rgba($ink-deep, .92);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    max-height: calc(100vh - 7rem);
+    max-height: calc(100dvh - 7rem);
+    margin-inline: auto;
+    background: $white; // for diagrams and screenshots with see-through parts
+  }
+
+  p {
+    margin: .75rem 0 0;
+  }
+
+  .btn-close {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    padding: .75rem;
+  }
+
+  &:focus-visible {
+    outline: 0;
+  }
+}
+
+.js .photo a,
+.js .gallery a {
+  cursor: zoom-in;
+}
+
+// Keep the page still behind the photo
+html:has(.viewer[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
