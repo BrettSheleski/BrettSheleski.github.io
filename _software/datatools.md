@@ -4,9 +4,9 @@ summary: A desktop app for connecting to different SQL databases in a consistent
 status: In development
 order: 1
 featured: true
-cover: /assets/images/linked-tables.svg
-cover_alt: Diagram of three made-up database tables linked to each other
-cover_whole: true
+cover: /assets/images/datatools-browse.png
+cover_alt: DataTools showing a made-up list of cribbage boards, with the wood one of them is made of below it
+cover_top: true
 ask: Curious about it?
 redirect_from:
   - /2018/12/02/DataTools-Program-To-Handle-SQL-Databases.html

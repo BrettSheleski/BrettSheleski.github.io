@@ -9,21 +9,60 @@
 
   .lead {
     max-width: 40em;
+    text-wrap: balance; // no single word left on the last line
+  }
+
+  .face {
+    width: 7.5rem;
+    height: 7.5rem;
+    border: 3px solid $primary;
+
+    @include media-breakpoint-up(md) {
+      width: 12rem;
+      height: 12rem;
+    }
   }
 }
 
-// The line drawing of a cribbage board (_includes/board-drawing.html)
+// One button per section: two by two on small screens, a row on big ones
+.hero-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem;
+  max-width: 26rem;
+
+  @include media-breakpoint-up(lg) {
+    display: flex;
+    max-width: none;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    padding-inline: 1rem;
+  }
+}
+
+// The round photo of me, in the hero and the header. Swap images/me.jpg to change both.
+.face {
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: 50%;
+}
+
+// The drawing of a cribbage board turning into code (_includes/board-drawing.html).
+// It stays centered. Phones see the middle of it, big enough to read, and wide
+// screens get more graph paper instead of a taller drawing.
 .board-drawing {
+  --drawing-height: clamp(6.5rem, 14vw, 11rem);
+  --drawing-width: calc(var(--drawing-height) * 1280 / 180);
   display: block;
-  width: 100%;
-  height: auto;
+  width: var(--drawing-width);
+  height: var(--drawing-height);
+  margin-inline: calc(50% - var(--drawing-width) / 2);
+  overflow: visible;
   fill: none;
   stroke: currentcolor;
-
-  // Phones: zoom in on the middle so the holes and text stay readable
-  @include media-breakpoint-down(md) {
-    height: 14rem;
-  }
 
   .graph {
     opacity: .16;
@@ -34,8 +73,22 @@
   }
 
   text {
-    font-size: 22px;
+    font-family: $font-family-monospace;
+    font-size: 26px;
     fill: currentcolor;
     stroke: none;
+  }
+
+  .bits {
+    fill: currentcolor;
+    stroke: none;
+
+    text {
+      font-size: 17px;
+    }
+  }
+
+  .note {
+    opacity: .7;
   }
 }

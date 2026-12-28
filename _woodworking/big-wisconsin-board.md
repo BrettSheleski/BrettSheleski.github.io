@@ -3,7 +3,6 @@ title: The big Wisconsin board
 summary: A cribbage board the size of a folding table, because it goes on a folding table.
 category: cribbage-boards
 order: 3
-featured: true
 cover: /assets/images/cribbage/wisconsin-2.jpg
 cover_alt: Table-size cribbage board with an outline of Wisconsin behind the peg holes
 cover_caption: The blurry spots are personal, so they're staying blurry.

@@ -11,6 +11,11 @@
     background: $mist;
   }
 
+  // A screenshot, where the top left is the interesting part
+  .card-img-top.is-top {
+    object-position: top left;
+  }
+
   .card-title a {
     color: inherit;
     text-decoration: none;

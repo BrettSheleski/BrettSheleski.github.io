@@ -3,7 +3,6 @@ title: Live-edge loon
 summary: A hand-painted loon on a chunk of wood that still has its bark.
 category: cribbage-boards
 order: 1
-featured: true
 cover: /assets/images/cribbage/loon-1.jpg
 cover_alt: Live-edge cribbage board with a black and white loon carved into the middle
 cover_caption: The blurry spots are place names I'm keeping to myself.

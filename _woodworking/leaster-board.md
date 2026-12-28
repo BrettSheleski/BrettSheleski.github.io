@@ -3,6 +3,7 @@ title: The Leaster Board
 summary: A long board for a game where everybody plays and everybody tries to lose.
 category: cribbage-boards
 order: 4
+featured: true
 cover: /assets/images/cribbage/leaster-1.jpg
 cover_alt: Eight chunky 3D-printed pegs in four colors at the end of a long, glossy cribbage board
 facts:

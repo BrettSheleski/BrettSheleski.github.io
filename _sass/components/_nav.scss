@@ -6,6 +6,15 @@
     font-family: $headings-font-family;
     font-weight: $headings-font-weight;
     font-size: $h4-font-size;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+  }
+
+  // Your photo next to your name (every page but the homepage, which has a big one)
+  .face {
+    width: 2.25rem;
+    height: 2.25rem;
   }
 
   .nav-link {

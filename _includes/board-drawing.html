@@ -1,19 +1,28 @@
-<svg class="board-drawing" viewBox="0 0 1280 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Line drawing of a cribbage board. Its length is marked: as long as the wood was.">
+{%- comment -%} The homepage drawing: three rows of cribbage holes that fall apart into three lines of code. Sized in _sass/components/_hero.scss. {%- endcomment -%}
+<svg class="board-drawing" viewBox="0 0 1280 180" role="img" aria-label="Line drawing of a cribbage board. Its right end breaks up into bits, which turn into code: while there is wood, drill. Always one more.">
   <defs><pattern id="graph" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40"></path></pattern></defs>
-  <rect class="graph" width="1280" height="340" fill="url(#graph)"></rect>
-  <rect x="80" y="110" width="1120" height="150" rx="14" stroke-width="3"></rect>
-  <rect x="92" y="122" width="1096" height="126" rx="8"></rect>
-  <g stroke-width="2" transform="translate(15)">
-  {%- for row in (0..2) -%}{%- assign y = row | times: 35 | plus: 150 -%}
-    {%- for group in (0..7) -%}
+  <rect class="graph" x="-1280" width="3840" height="180" fill="url(#graph)"></rect>
+  <path stroke-width="3" d="M520 25H94a14 14 0 0 0-14 14v102a14 14 0 0 0 14 14h410M536 25h26M576 24h13M604 21h6M522 155h30M568 156h15M598 160h7"></path>
+  <path d="M505 37H100a8 8 0 0 0-8 8v90a8 8 0 0 0 8 8h390M518 37h18M550 36h8M504 143h22M540 144h10"></path>
+  <g stroke-width="2">
+  {%- for row in (0..2) -%}{%- assign y = row | times: 35 | plus: 55 -%}
+    {%- for group in (0..2) -%}
       {%- for hole in (0..4) -%}
-        {%- assign x = hole | times: 20 -%}{%- assign start = group | times: 130 | plus: 130 -%}{%- assign x = x | plus: start -%}
+        {%- assign start = group | times: 130 | plus: 145 -%}{%- assign x = hole | times: 20 | plus: start -%}
         <circle cx="{{ x }}" cy="{{ y }}" r="5"></circle>
       {%- endfor -%}
     {%- endfor -%}
   {%- endfor -%}
+  <circle cx="535" cy="55" r="5"></circle><circle cx="555" cy="55" r="5"></circle><circle cx="576" cy="53" r="4.5"></circle>
+  <circle cx="535" cy="90" r="5"></circle><circle cx="555" cy="90" r="5"></circle><circle cx="575" cy="91" r="5"></circle><circle cx="596" cy="88" r="4"></circle>
+  <circle cx="535" cy="125" r="5"></circle><circle cx="556" cy="126" r="4.5"></circle>
   </g>
-  <g stroke-width="2.5" transform="translate(15)"><path class="peg" d="M275 150V88a5 5 0 0 1 10 0v62"></path><path class="peg" d="M405 150V88a5 5 0 0 1 10 0v62"></path><path class="peg" d="M535 185v-62a5 5 0 0 1 10 0v62"></path></g>
-  <path stroke-width="2" d="M80 276v42M1200 276v42M80 304h360M840 304h360M80 304l14-6v12zM1200 304l-14-6v12z"></path>
-  <text x="640" y="311" text-anchor="middle">as long as the wood was</text>
+  <g class="bits">
+    <path d="M592 46h8v8h-8zM627 60h7v7h-7zM616 100h7v7h-7zM574 121h8v8h-8zM612 134h6v6h-6zM652 78h6v6h-6zM640 30h5v5h-5zM662 112h5v5h-5z"></path>
+    <path class="peg" d="M610 74h7v7h-7zM596 112h6v6h-6zM655 48h6v6h-6zM636 146h5v5h-5z"></path>
+    <text x="606" y="58">1</text><text x="630" y="92">0</text><text x="592" y="140">0</text><text x="636" y="126">1</text><text x="668" y="68">0</text><text x="672" y="100">1</text>
+  </g>
+  <g class="code"><text x="700" y="64">while (wood) {</text><text x="731" y="99">drill(wood);</text><text class="note" x="970" y="99">// always one more</text><text x="700" y="134">}</text></g>
+  <g stroke-width="2.5"><path class="peg" d="M180 55V14a5 5 0 0 1 10 0v41"></path><path class="peg" d="M310 90V49a5 5 0 0 1 10 0v41"></path><path class="peg" d="M440 55V14a5 5 0 0 1 10 0v41"></path></g>
+  <path class="peg" d="M724 113h12v26h-12z"></path>
 </svg>

@@ -1,14 +1,23 @@
 ---
 layout: base
 ---
+{% assign woodworking = site.woodworking | where: "category", "other" | where: "featured", true %}
 {% assign boards = site.woodworking | where: "category", "cribbage-boards" | where: "featured", true %}
 {% assign software = site.software | where: "featured", true %}
 {% assign oddity = site.random | where: "featured", true | first %}
 <header class="hero">
-<div class="container pt-5 pb-3">
+<div class="container pt-5 pb-3 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-4">
+<img class="face order-md-last" src="/images/me.jpg" alt="Brett, squinting into the sun and smiling" width="385" height="426">
+<div>
 <h1>I make stuff :)</h1>
 <p class="lead">Software, cribbage boards, furniture, and the occasional thing nobody asked for.</p>
-<a class="btn btn-primary" href="/cribbage-boards/">See the boards</a>
+<div class="hero-links">
+<a class="btn btn-primary" href="/software/">Software</a>
+<a class="btn btn-primary" href="/woodworking/">Woodworking</a>
+<a class="btn btn-primary" href="/cribbage-boards/">Cribbage boards</a>
+<a class="btn btn-primary" href="/random/">Random stuff</a>
+</div>
+</div>
 </div>
 {% include board-drawing.html %}
 </header>
@@ -18,6 +27,15 @@ layout: base
 <div class="section-top"><h2 id="software">Software</h2><a href="/software/">All software</a></div>
 <div class="row g-4 even-pictures">
 {% for item in software limit: 2 %}<div class="{% if forloop.first %}col-lg-7{% else %}col-lg-5{% endif %}">{% include card.html item=item %}</div>{% endfor %}
+</div>
+</div>
+</section>
+
+<section class="section pt-0" aria-labelledby="woodworking">
+<div class="container">
+<div class="section-top"><h2 id="woodworking">Woodworking</h2><a href="/woodworking/">All the woodworking</a></div>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+{% for item in woodworking limit: 3 %}<div class="col">{% include card.html item=item %}</div>{% endfor %}
 </div>
 </div>
 </section>
@@ -39,15 +57,3 @@ layout: base
 </div>
 </div>
 </section>{% endif %}
-
-<section class="section" aria-labelledby="more">
-<div class="container">
-<h2 id="more" class="mb-4">Everything else</h2>
-<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 more-links">
-<div class="col"><a href="/software/"><strong>More software</strong><span>The rest of the code</span></a></div>
-<div class="col"><a href="/woodworking/"><strong>Other woodworking</strong><span>Things you can't play cribbage on</span></a></div>
-<div class="col"><a href="/random/"><strong>Random stuff</strong><span>Hard to explain</span></a></div>
-<div class="col"><a href="/posts.html"><strong>Posts</strong><span>The occasional write-up</span></a></div>
-</div>
-</div>
-</section>

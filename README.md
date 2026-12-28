@@ -59,7 +59,7 @@ The story goes here.
 
 - `category` is only for woodworking: `cribbage-boards` or `other`.
 - `order` sorts the lists. `featured` puts it on the homepage.
-- `cover` is the picture on the card. On woodworking and random pages, it is also the big photo at the top, so there is no need to repeat it in `photos`.
+- `cover` is the picture on the card. On woodworking and random pages, it is also the big photo at the top, so there is no need to repeat it in `photos`. For a screenshot, add `cover_top: true` to keep its top left in view. For a diagram, add `cover_whole: true` to show all of it.
 - `tall_photos: true` suits photos taken with the phone upright.
 - `facts` and `photos` are optional, and `facts` can have any names you like.
 - Software can also have a `status` and a list of `links`, each with `text` and `url`. `tip: true` adds the tip link, and `ask` adds a contact line.
