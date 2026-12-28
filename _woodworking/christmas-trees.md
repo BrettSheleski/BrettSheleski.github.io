@@ -18,5 +18,8 @@ photos:
   - src: /assets/images/woodworking/trees-4.jpg
     alt: A 2x4 Christmas tree with a dark finish
     caption: One of them went dark.
+  - src: /assets/images/woodworking/trees-5.jpg
+    alt: A 2x4 Christmas tree with a dark brown finish, standing on a paint-covered board
+    caption: Another dark one. October 2025.
 ---
 These are simple Christmas trees made out of 2×4s. Sometimes I just get an urge to make something, so I'll make a dozen of these and give them to people.
