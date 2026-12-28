@@ -30,6 +30,21 @@ photos:
   - src: /assets/images/random/shamus-new-yard.jpg
     alt: The figure in its green outfit in a different yard, on a wheeled stand
     caption: Same outfit, different yard.
+  - src: /assets/images/random/shamus-splits.jpg
+    alt: The figure doing the splits in a T-shirt and shorts, holding up a wreath of Easter eggs over a sign that says Cribbage tonight?
+    caption: It's a fair question. April 2026.
+  - src: /assets/images/random/shamus-graduation.jpg
+    alt: The figure in a black graduation gown, waving from a front lawn
+    caption: Dressed for a graduation. May 2026.
+  - src: /assets/images/random/shamus-congrats.jpg
+    alt: The figure at night in just his underwear, lit from below, behind a sign that says Congrats
+    caption: Same day, after dark. I blurred the graduate's name.
+  - src: /assets/images/random/shamus-returned.jpg
+    alt: The figure in his underwear with one hand on his hip, on a lawn behind the Get Shamus'd sign
+    caption: A neighbor "returned" him to me. June 2026.
+  - src: /assets/images/random/shamus-baby.jpg
+    alt: The figure in a pink shower cap and a robe covered in hearts, with a doll in a baby carrier
+    caption: Welcoming a new baby. November 2026. I blurred this name too.
   - src: /assets/images/random/shamus-trophy.jpg
     alt: A trophy with a gold figure of a man on top of a beer can
     caption: The other thing that came out of that photo.
@@ -40,6 +55,8 @@ I turned it into a life-sized, South Park-style wooden cutout and put it in his 
 
 He was out ice fishing at the time. When he got back in his side-by-side, I looked out my window and he was just staring at it. I went out, and he was laughing his ass off. I told him all the joints move, and he yelled, "It articulates!?!?! I love it!"
 
+{% include photo.html src="/assets/images/random/shamus-meets-himself.jpg" alt="A snowy yard at night, with the headlights of a dark side-by-side shining on the wooden figure and its Get Shamus'd sign" caption="The real Shamus, seeing Woody Shamus for the first time. January 2026." zoom=true %}
+
 Then he built it a stand on wheels, which is when things got out of hand.
 
 ## Where he goes now
@@ -47,6 +64,12 @@ Then he built it a stand on wheels, which is when things got out of hand.
 Now we dress him up and leave him in a neighbor's yard with a silly message. He comes out for St. Patrick's Day, graduation parties, birthdays and new babies. Sometimes it's just because.
 
 There's no real logic to where or when he shows up. It just happens. Beer may be involved in the decisions.
+
+{% include photo.html src="/assets/images/random/shamus-window.jpg" alt="The figure in a Packers jersey outside a house at night, with his reflection staring out of a dark window" caption="Another neighbor's back yard, September 2026. Beer was involved." zoom=true %}
+
+It isn't always me, either. Some other neighbors did this one around the Fourth of July. I just got to see it out my front window.
+
+{% include photo.html src="/assets/images/random/shamus-fourth.jpg" alt="The figure saluting in a stars and stripes bow tie, on a lawn full of white underwear on sticks" caption="Those are all underwear." zoom=true %}
 
 ## The trophy
 
