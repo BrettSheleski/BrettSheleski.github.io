@@ -26,7 +26,7 @@ photos:
     alt: A small trophy with the back half of a gold horse on a wood base
     caption: The other trophy.
 ---
-The gold man on top is my neighbor Shamus. He comes from the same photo as [Woody Shamus](/random/woody-shamus/).
+The champion of our [cribbage league](/cribbage-league/) gets the big one. The gold man on top is my neighbor Shamus. He comes from the same photo as [Woody Shamus](/random/woody-shamus/).
 
 I loaded the photo into a website that makes a 3D model out of a picture. Then I brought the model into Autodesk Fusion, scaled it, and gave him a small disc to stand on. Another neighbor printed him on his 3D printer.
 
