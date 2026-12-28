@@ -38,3 +38,5 @@ The top is oak stair treads. I cut off the rounded front edges and glued the boa
 Then I traced every territory onto the wood and routed out a pocket for each one to sit in. I did that by hand with my trim router. It was not fun, and it took a long time. The lines that connect the continents are routed too, just like on the regular board.
 
 I left a crack between the territories so you could see the borders. Then I covered it all in epoxy, and a lot of the lines basically disappeared. So when we play, I draw the borders back in with a whiteboard marker.
+
+Later I made [a pair of benches](/woodworking/kitchen-benches/) to go with it.
