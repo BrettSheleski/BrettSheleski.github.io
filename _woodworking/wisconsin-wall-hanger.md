@@ -2,7 +2,7 @@
 title: Giant Wisconsin
 summary: The wall needed something on it, so I put a state on it.
 category: other
-order: 5
+order: 6
 cover: /assets/images/woodworking/wisconsin-1.jpg
 cover_alt: A dark wood cutout of Wisconsin hanging on a blue-gray wall above a table
 cover_caption: It's hard to tell from here, but it's about four feet tall.

@@ -2,7 +2,7 @@
 title: LEGO table
 summary: Currently used for stacking crap on.
 category: other
-order: 11
+order: 12
 cover: /assets/images/woodworking/lego-table-1.jpg
 cover_alt: A wooden table with a green LEGO baseplate top and a few bricks on it
 facts:

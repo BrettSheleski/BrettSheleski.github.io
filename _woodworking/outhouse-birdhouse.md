@@ -2,7 +2,7 @@
 title: The outhouse
 summary: It's a birdhouse.
 category: other
-order: 9
+order: 10
 cover: /assets/images/woodworking/outhouse-1.jpg
 cover_alt: A small wooden outhouse with a crescent moon cut in the front and a round hole in the door
 facts:

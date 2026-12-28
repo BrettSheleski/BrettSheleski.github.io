@@ -2,7 +2,7 @@
 title: Patio bench
 summary: Cedar, with a raised spot in the middle and flower boxes at the ends.
 category: other
-order: 3
+order: 4
 featured: true
 cover: /assets/images/woodworking/bench-1.jpg
 cover_alt: A long cedar bench with a raised section in the middle and a flower box at each end

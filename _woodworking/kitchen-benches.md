@@ -2,7 +2,7 @@
 title: Kitchen benches
 summary: A pair of benches for a table that is also a Risk board.
 category: other
-order: 13
+order: 2
 cover: /assets/images/woodworking/kitchen-bench-1.jpg
 cover_alt: A long wooden bench with a golden brown finish, sitting on a blue moving blanket
 facts:

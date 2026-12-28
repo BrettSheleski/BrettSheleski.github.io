@@ -2,8 +2,7 @@
 title: Headboard
 summary: I needed a headboard, so I made one.
 category: other
-order: 4
-featured: true
+order: 5
 cover: /assets/images/woodworking/headboard-2.jpg
 cover_alt: A dark wood headboard with two wide panels, standing in a garage
 facts:

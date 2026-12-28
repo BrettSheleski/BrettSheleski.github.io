@@ -2,7 +2,6 @@
 title: Comchap and Comcut
 summary: Comchap marks the commercials in your recordings as chapters. Comcut cuts them out.
 order: 2
-featured: true
 cover: /assets/images/recording-chapters.svg
 cover_alt: Diagram of a recording with its commercials marked, then with them cut out
 cover_whole: true

@@ -22,6 +22,15 @@ layout: base
 {% include board-drawing.html %}
 </header>
 
+{% if oddity %}<section class="band" aria-labelledby="oddity">
+<div class="container">
+<div class="row g-4 g-lg-5 align-items-center">
+<div class="col-md-6"><img class="img-fluid photo-edge" src="{{ oddity.home_photo | default: oddity.cover | relative_url }}" alt="{{ oddity.home_alt | default: oddity.cover_alt | escape }}"></div>
+<div class="col-md-6"><h2 id="oddity">{{ oddity.title }}</h2><p>{{ oddity.home_text | default: oddity.summary }}</p><p class="mb-0"><a href="{{ oddity.url | relative_url }}">The whole story</a></p></div>
+</div>
+</div>
+</section>{% endif %}
+
 <section class="section" aria-labelledby="software">
 <div class="container">
 <div class="section-top"><h2 id="software">Software</h2><a href="/software/">All software</a></div>
@@ -48,12 +57,3 @@ layout: base
 </div>
 </div>
 </section>
-
-{% if oddity %}<section class="band" aria-labelledby="oddity">
-<div class="container">
-<div class="row g-4 g-lg-5 align-items-center">
-<div class="col-md-6"><img class="img-fluid photo-edge" src="{{ oddity.cover | default: '/assets/images/placeholder.svg' | relative_url }}" alt="{{ oddity.cover_alt | escape }}" loading="lazy"></div>
-<div class="col-md-6"><h2 id="oddity">{{ oddity.title }}</h2><p>{{ oddity.summary }}</p><p class="mb-0"><a href="{{ oddity.url | relative_url }}">The whole story</a></p></div>
-</div>
-</div>
-</section>{% endif %}

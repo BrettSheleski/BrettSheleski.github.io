@@ -2,7 +2,7 @@
 title: 2×4 Christmas trees
 summary: Sometimes I just get an urge to make a dozen of something.
 category: other
-order: 10
+order: 11
 cover: /assets/images/woodworking/trees-1.jpg
 cover_alt: A big stack of 2x4 pieces with angled ends on a workbench
 cover_caption: Some assembly required.

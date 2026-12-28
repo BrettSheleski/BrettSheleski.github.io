@@ -2,7 +2,7 @@
 title: One-leg dart table
 summary: Somewhere to stand around while you wait to throw.
 category: other
-order: 6
+order: 7
 cover: /assets/images/woodworking/dart-table-1.jpg
 cover_alt: A glossy black tabletop with rounded corners and a raised back edge, on a workbench
 facts:

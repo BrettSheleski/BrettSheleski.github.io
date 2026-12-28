@@ -2,7 +2,8 @@
 title: The "Your Ball" sign
 summary: Helpful directions for golfers.
 category: other
-order: 8
+order: 9
+featured: true
 cover: /assets/images/woodworking/your-ball.jpg
 cover_alt: A wooden arrow sign that says Your Ball, 30ft, with little waves under the distance
 facts:

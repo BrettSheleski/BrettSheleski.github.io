@@ -5,6 +5,9 @@ order: 1
 featured: true
 cover: /assets/images/random/shamus-cover.jpg
 cover_alt: A wooden cartoon man in a green striped hat, waving a shamrock flag and holding up a beer
+home_photo: /assets/images/random/shamus-meets-himself.jpg
+home_alt: A snowy yard at night, with the headlights of a dark side-by-side shining on a life-sized wooden cartoon man
+home_text: I made a life-sized wooden version of my neighbor and put it in his yard. This is him finding it.
 facts:
   Height: Life-sized
   Joints: They all move

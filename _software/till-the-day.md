@@ -2,6 +2,7 @@
 title: Till the Day
 summary: Make a countdown and share it with a link. No sign-up.
 order: 3
+featured: true
 cover: /assets/images/till-the-day.png
 cover_alt: "A beach-themed countdown page: 190 days until Up north with a cribbage board"
 tip: true
