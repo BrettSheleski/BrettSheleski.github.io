@@ -8,3 +8,10 @@ for (const button of document.querySelectorAll<HTMLButtonElement>(".mode-toggle"
 }
 
 setUpViewer();
+
+// GitHub adds its own links to gists after the page is built. Open those in a
+// new tab too, like every other outside link (_plugins/external_links.rb).
+for (const link of document.querySelectorAll<HTMLAnchorElement>(".gist-embed a")) {
+  link.target = "_blank";
+  link.rel = "noopener";
+}
