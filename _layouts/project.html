@@ -16,4 +16,5 @@ layout: base
 {% if page.facts %}<aside class="col-lg-4 order-first order-lg-last" aria-label="Details"><dl class="facts">{% for fact in page.facts %}<dt>{{ fact[0] }}</dt><dd>{{ fact[1] }}</dd>{% endfor %}</dl></aside>{% endif %}
 </div>
 {% if page.photos %}{% include gallery.html photos=page.photos tall=page.tall_photos %}{% endif %}
+{% include next.html %}
 </article>

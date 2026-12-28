@@ -52,3 +52,18 @@
   display: block;
   overflow-x: auto;
 }
+
+// The link to the next project, at the bottom of every project page
+.next-project {
+  padding-top: map-get($spacers, 3);
+  margin-top: map-get($spacers, 5);
+  border-top: 1px solid var(--#{$prefix}border-color);
+
+  a {
+    @include font-size($h4-font-size);
+    display: inline-block;
+    padding-block: .5rem;
+    font-family: $headings-font-family;
+    font-weight: $headings-font-weight;
+  }
+}

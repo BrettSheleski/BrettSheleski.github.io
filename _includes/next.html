@@ -1,0 +1,11 @@
+{%- comment -%} A link to the next project in the same section. The last one goes back to the first. {%- endcomment -%}
+{%- if page.layout == "software" -%}{%- assign siblings = site.software -%}
+{%- elsif page.collection == "random" -%}{%- assign siblings = site.random -%}
+{%- elsif page.category == "cribbage-boards" -%}{%- assign siblings = site.woodworking | where: "category", "cribbage-boards" -%}
+{%- else -%}{%- assign siblings = site.woodworking | where: "category", "other" -%}{%- endif -%}
+{%- assign next = siblings | first -%}{%- assign found = false -%}
+{%- for item in siblings -%}
+{%- if found -%}{%- assign next = item -%}{%- break -%}{%- endif -%}
+{%- if item.url == page.url -%}{%- assign found = true -%}{%- endif -%}
+{%- endfor -%}
+<nav class="next-project" aria-label="Next project"><a href="{{ next.url | relative_url }}">Next: {{ next.title }} <span aria-hidden="true">&rarr;</span></a></nav>
