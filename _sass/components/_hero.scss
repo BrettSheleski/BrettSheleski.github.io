@@ -10,6 +10,10 @@
   .lead {
     max-width: 40em;
     text-wrap: balance; // no single word left on the last line
+
+    a {
+      color: inherit;
+    }
   }
 
   .face {

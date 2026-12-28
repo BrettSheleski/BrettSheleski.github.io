@@ -10,7 +10,7 @@ layout: base
 <img class="face order-md-last" src="/images/me.jpg" alt="Brett, squinting into the sun and smiling" width="385" height="426">
 <div>
 <h1>I make stuff :)</h1>
-<p class="lead">Software, cribbage boards, furniture, and the occasional thing nobody asked for.</p>
+<p class="lead">I write code for a living. When I’m not doing that for “The Man”, I work on side projects and make things, mostly out of wood. <a href="/about/">More about me</a></p>
 <div class="hero-links">
 <a class="btn btn-primary" href="/software/">Software</a>
 <a class="btn btn-primary" href="/woodworking/">Woodworking</a>
@@ -52,7 +52,7 @@ layout: base
 {% if oddity %}<section class="band" aria-labelledby="oddity">
 <div class="container">
 <div class="row g-4 g-lg-5 align-items-center">
-<div class="col-md-6"><img class="img-fluid" src="{{ oddity.cover | default: '/assets/images/placeholder.svg' | relative_url }}" alt="{{ oddity.cover_alt | escape }}" loading="lazy"></div>
+<div class="col-md-6"><img class="img-fluid photo-edge" src="{{ oddity.cover | default: '/assets/images/placeholder.svg' | relative_url }}" alt="{{ oddity.cover_alt | escape }}" loading="lazy"></div>
 <div class="col-md-6"><h2 id="oddity">{{ oddity.title }}</h2><p>{{ oddity.summary }}</p><p class="mb-0"><a href="{{ oddity.url | relative_url }}">The whole story</a></p></div>
 </div>
 </div>
