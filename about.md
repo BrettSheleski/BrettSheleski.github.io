@@ -55,7 +55,7 @@ You can contact me about anything. I can't promise I'll take on your project, si
 
 ## Give me money
 
-You don't have to. But if something here made you laugh, here are your options:
+You don't have to. If you really want to, here are some options:
 
 {% include tips.html %}
 
