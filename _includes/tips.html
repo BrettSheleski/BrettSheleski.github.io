@@ -1,0 +1,4 @@
+{%- comment -%} PayPal links for the amounts in _data/tips.yml {%- endcomment -%}
+<ul class="tips">
+{% for tip in site.data.tips %}<li><a class="btn btn-outline-secondary" href="{{ site.tip_url }}/{{ tip.amount }}">{{ tip.label }}</a><span>{{ tip.message }}</span></li>
+{% endfor %}</ul>

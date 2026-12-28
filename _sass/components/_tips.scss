@@ -1,0 +1,17 @@
+// The PayPal amounts on the About page (_includes/tips.html)
+.tips {
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 8rem 1fr;
+    gap: $spacer;
+    align-items: center;
+    margin-bottom: .75rem;
+  }
+
+  .btn {
+    padding-inline: .5rem;
+  }
+}

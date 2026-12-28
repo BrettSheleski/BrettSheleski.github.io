@@ -22,6 +22,15 @@ I learned Visual Basic in high school, where I was also an AutoCAD drafter. Then
 
 I've always been a tinkerer who figures stuff out. Sometimes I get tired of doing something over and over, think "there's gotta be a better way", and just will it into existence. That's where some of [my software](/software/) comes from.
 
+## I have two welding patents, and I can't weld
+
+I did some R&D work, building things that tracked a welding torch with real sensors and showed it in Unity. Two patents popped out:
+
+- **[A helmet that tracks your welding](https://patents.google.com/patent/US11922644B2/en).** It follows the torch, and it can tell your head moving from the torch moving.
+- **[Feedback on your technique, on any slope](https://patents.google.com/patent/US12734618B2/en).** You show it how the joint is angled, and it tells you how you're doing.
+
+I'm one of two inventors on both. I have still never learned to weld.
+
 ## Then came the cribbage boards
 
 I like making [cribbage boards](/cribbage-boards/), for some reason. I got a mini CNC machine a few years ago, and that sort of got me into it. I'd come up with an idea, open Autodesk Fusion and get creative.
@@ -43,6 +52,12 @@ The machine can only make things about the size of a sheet of paper, though. So 
 You can contact me about anything. I can't promise I'll take on your project, since my free time mostly goes to things I enjoy. But I'm happy to hear about it.
 
 {% include contact.html text="Go ahead." %}
+
+## Give me money
+
+You don't have to. But if something here made you laugh, here are your options:
+
+{% include tips.html %}
 
 </div></div>
 </div>

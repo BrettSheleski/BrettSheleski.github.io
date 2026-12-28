@@ -10,8 +10,9 @@ github_url: https://github.com/BrettSheleski
 linkedin_url: https://www.linkedin.com/in/brettsheleski/
 contact_url: https://docs.google.com/forms/d/e/1FAIpQLSfdRa36RHDLfgMzs-iZsY77dvbIOEHeRZZ0i7-GNAxGINUfnw/viewform
 
-# The tip link on free software pages (front matter: tip: true)
-tip_url: https://www.paypal.me/BrettSheleski/1
+# PayPal. Free software pages ask for $1 (front matter: tip: true). The About
+# page has more amounts, from _data/tips.yml.
+tip_url: https://www.paypal.me/BrettSheleski
 
 markdown: kramdown
 kramdown:

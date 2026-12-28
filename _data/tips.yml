@@ -1,0 +1,16 @@
+# The PayPal amounts on the About page. "amount" goes in the link, so no commas.
+- amount: 1
+  label: $1
+  message: Buys a pencil. I'll lose it within the hour.
+- amount: 10
+  label: $10
+  message: Buys beer. For making trophies, obviously.
+- amount: 100
+  label: $100
+  message: Buys wood. Not a lot of wood. Have you seen what wood costs?
+- amount: 1000
+  label: $1,000
+  message: Goes toward a CNC machine that can make something bigger than a sheet of paper.
+- amount: 1000000
+  label: $1,000,000
+  message: Please call me first. One of us has made a mistake.
